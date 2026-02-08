@@ -1,0 +1,5 @@
+{
+  "name": "Restaurant POS",
+  "description": "A comprehensive, cloud-based restaurant Point of Sale (POS) web application supporting order management, menu, inventory, table management, KDS, and various user roles.",
+  "requestFramePermissions": []
+}
